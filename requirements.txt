@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+langchain-google-genai
+langchain-qdrant
+langchain-huggingface
+qdrant-client
+fastapi
+uvicorn
+pydantic
