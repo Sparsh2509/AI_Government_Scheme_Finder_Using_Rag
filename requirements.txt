@@ -3,8 +3,8 @@ python-dotenv
 langchain-google-genai
 langchain-qdrant
 langchain-huggingface
-qdrant-client
 fastapi
 uvicorn
 pydantic
 sentence-transformers
+qdrant-client==1.17.0
