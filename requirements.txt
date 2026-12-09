@@ -7,3 +7,4 @@ qdrant-client
 fastapi
 uvicorn
 pydantic
+sentence-transformers
